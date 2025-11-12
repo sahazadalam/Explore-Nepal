@@ -1,0 +1,218 @@
+.footer {
+  background: #000000;
+  color: #ffffff;
+  padding: 2rem 0 0;
+  margin-top: auto;
+  border-top: 1px solid #333;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Main Footer Content - Compact */
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  padding-bottom: 1.5rem;
+}
+
+.footer-main-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.brand-info .footer-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4a5bb5;
+  margin-bottom: 0.25rem;
+}
+
+.brand-info .footer-tagline {
+  color: #888;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.developer-info {
+  margin-top: 0.5rem;
+}
+
+.developer-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: rgba(74, 91, 181, 0.1);
+  border-radius: 8px;
+  border: 1px solid rgba(74, 91, 181, 0.2);
+}
+
+.developer-icon {
+  font-size: 1.25rem;
+  width: 24px;
+  text-align: center;
+}
+
+.developer-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.developed-by {
+  color: #888;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.developer-name {
+  color: #4a5bb5;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+/* Links Section - Compact */
+.footer-links-section {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.footer-links-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.link-group h4 {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.link-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-link {
+  color: #888;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  color: #4a5bb5;
+}
+
+/* Bottom Bar - Compact */
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding: 1rem 0;
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.copyright {
+  color: #666;
+  font-size: 0.8rem;
+}
+
+.footer-tech {
+  color: #666;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer-links-section {
+    justify-content: flex-start;
+  }
+
+  .footer-links-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    width: 100%;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  .footer {
+    padding: 1.5rem 0 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-links-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .footer-container {
+    padding: 0 0.75rem;
+  }
+
+  .developer-badge {
+    padding: 0.5rem;
+  }
+
+  .developer-text {
+    gap: 0.05rem;
+  }
+
+  .developed-by {
+    font-size: 0.7rem;
+  }
+
+  .developer-name {
+    font-size: 0.9rem;
+  }
+}
+
+/* Animation for developer badge */
+.developer-badge {
+  transition: all 0.3s ease;
+}
+
+.developer-badge:hover {
+  background: rgba(74, 91, 181, 0.15);
+  border-color: rgba(74, 91, 181, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Smooth transitions for links */
+.footer-link {
+  position: relative;
+  padding-left: 0;
+  transition: all 0.2s ease;
+}
+
+.footer-link:hover {
+  padding-left: 5px;
+}
